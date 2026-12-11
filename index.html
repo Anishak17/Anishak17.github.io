@@ -364,6 +364,7 @@ const PASSES=[
 ];
 /* Agent knowledge: keywords → tool + answer. Edit freely. */
 const KB=[
+ {k:["rag","retrieval","chunk","chunking","embedding","recall","faithfulness","evaluation","eval"],tool:"get_project('raglab')",a:"RAG Quality Lab is Anisha's test bench for retrieval. It compares chunking and retrieval setups side by side and scores recall, MRR, precision and answer faithfulness, all in your browser."},
  {k:["agent","support","current","now","job"],tool:"get_project('support')",a:"Anisha is an AI Innovation Engineer in Utrecht. Her AI support agent project answers FAQs, looks up orders and hands hard cases to a person, with every change waiting for human approval. Try it live in the Support Agent Demo."},
  {k:["multi-agent","multi","single","router","hitl","approval","redaction","pii","demo"],tool:"get_project('support')",a:"Her Support Agent Demo compares one agent with a router that delegates to specialist agents. It has a C# API with an MCP server, an Angular UI, PII redaction and human approval for refunds and cancellations, and it runs free in your browser."},
  {k:["mcp","tenant","tool","secure","security"],tool:"get_project('mtg')",a:"She built tenant-scoped MCP tools so an agent reads only the current customer's data, and MCP Tenant Guard to test MCP servers for cross-tenant leaks. Security and reliability are a big focus in her work."},
