@@ -6,7 +6,13 @@ It explains concepts, writes graded exercises, asks likely interview questions, 
 
 **Why this matters for interviews:** senior interviewers probe whether you built your own work and understand it. Use the tutor to learn, then write the code yourself and be ready to explain every line out loud. If you can't explain it without the tutor, you don't know it yet.
 
-## Setup
+## Free option (no API key): use Claude Pro
+
+If you don't want to pay for an API, follow [PROMPT.md](PROMPT.md). It gives you the same tutor as a Claude Project instruction, which you use with your existing Claude Pro plan.
+
+The Python script below needs an API key, which is billed separately from Claude Pro.
+
+## Setup (Python script, needs API key)
 
 1. Install Python 3.10 or newer.
 2. Create and activate a virtual environment:
