@@ -4,7 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anisha Kingsly — Full-Stack AI Engineer</title>
-<meta name="description" content="Anisha Kingsly, full-stack AI engineer in the Netherlands. Production LLM agents, .NET, Python and ML, drawn as a transit map.">
+<meta name="description" content="Anisha Kingsly, full-stack AI engineer in Almere, Netherlands. Production LLM agents, .NET, Python and ML, drawn as a transit map.">
+<link rel="canonical" href="https://anishak17.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23d8231b' stroke-width='6'/%3E%3Crect x='1' y='13' width='30' height='6' fill='%231c3fd6'/%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://anishak17.github.io/">
+<meta property="og:title" content="Anisha Kingsly — Full-Stack AI Engineer">
+<meta property="og:description" content="Production LLM agents, .NET, Python and ML. 20 live demos you can try, drawn as a transit map.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Anisha Kingsly — Full-Stack AI Engineer">
+<meta name="twitter:description" content="Production LLM agents, .NET, Python and ML. 20 live demos you can try, drawn as a transit map.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Overpass:wght@300;400;600;800;900&display=swap" rel="stylesheet">
@@ -140,6 +149,12 @@ nav.links a:hover{background:var(--soft)}
 .bdetail ul{margin:0;padding-left:1.1em}
 .bdetail.open{display:block}
 @media(max-width:700px){.bhead{display:none}.brow{grid-template-columns:1fr;gap:6px}}
+/* skills */
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;margin-top:24px}
+.skill{border-radius:18px;padding:18px 20px;border:1.5px solid var(--rule);border-left:8px solid var(--c)}
+.skill h3{font-size:17px;font-weight:800;margin:0 0 10px}
+.skill ul{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.skill li{font-size:14px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--soft)}
 /* passes */
 .passes{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:16px;margin-top:24px}
 .pass{border-radius:18px;padding:20px;border:1.5px solid var(--rule);background:var(--bg);border-top:10px solid var(--c)}
@@ -190,7 +205,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
 <body>
 <header class="top"><div class="wrap">
   <a class="logo" href="#top" aria-label="Anisha Kingsly, home"><span class="roundel" aria-hidden="true"></span>Anisha Kingsly</a>
-  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#agent">Ask my agent</a><a href="#journey">Experience</a><a href="#contact">Contact</a></nav>
+  <nav class="links" aria-label="Sections"><a href="#work">Work</a><a href="#agent">Ask my agent</a><a href="#resume">Resume</a><a href="#journey">Experience</a><a href="#contact">Contact</a></nav>
   <button class="kbtn" id="openPal" aria-label="Open the Where to? search">Where to? <kbd>/</kbd></button>
 </div></header>
 
@@ -198,12 +213,12 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
 <section class="band"><div class="wrap hero">
   <div class="intro">
     <div>
-      <span class="pill"><i></i>EU work authorized · Hilversum, NL</span>
+      <span class="pill"><i></i><span>EU work authorized&nbsp;· Almere,&nbsp;NL</span></span>
       <h1>Hi, I'm Anisha. I take AI from idea to production.</h1>
     </div>
     <div>
-      <p>Full-stack AI engineer with 5+ years in C#/.NET and Python. I build AI agents end to end, from tools and guardrails to the chat UI, and most of the stops below have a live demo. This map is my work: each line is a skill, each stop is something I built. Dashed stops are still under construction.</p>
-      <div class="row"><a class="btn" href="resume.pdf">Download CV</a><a class="btn ghost" href="#agent">Ask my agent</a></div>
+      <p>Full-stack AI engineer with 5+ years in C#/.NET and Python. I build AI agents end to end, from tools and guardrails to the chat UI, and most of the stops below have a live demo. This map is my work: each line is a skill, each stop is something I built.</p>
+      <div class="row"><a class="btn" href="#resume">View resume</a><a class="btn ghost" href="#agent">Ask my agent</a></div>
     </div>
   </div>
   <div class="mapbox" id="mapbox">
@@ -251,6 +266,13 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
   </div>
 </div></section>
 
+<section class="band" id="resume"><div class="wrap">
+  <h2>Resume</h2>
+  <p class="lede">Full-stack engineer with 5+ years of production experience in C#/.NET and Python, taking AI features from idea to production. I currently own an LLM support agent (.NET Core, Claude API) live for 120+ client organizations, with secure multi-tenant data access via MCP, streaming responses and Cosmos DB telemetry. Before that: banking KYC solutions and ML data pipelines. I use AI-assisted tools such as Claude Code for development, testing and code review, with a focus on security, code quality and reliability.</p>
+  <div class="skills" id="skillList"></div>
+  <p class="note" style="margin-top:18px">Experience, education and certifications are below. Want the full CV? Ask me on <a href="https://www.linkedin.com/in/anisha-kingsly">LinkedIn</a>.</p>
+</div></section>
+
 <section class="band" id="journey"><div class="wrap">
   <h2>Departures</h2>
   <p class="lede">Where I've worked and studied. Select a row for what I did there.</p>
@@ -268,7 +290,7 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
 
 <section class="band" id="contact"><div class="wrap">
   <h2>Ticket office</h2>
-  <p class="lede">Hiring, collaborating, or just curious? Write your message and print a ticket. It reaches me through the contact form, or you can paste it into a LinkedIn message.</p>
+  <p class="lede">Hiring, collaborating, or just curious? Write your message here, copy it, and paste it into a LinkedIn message. Nothing is sent from this page.</p>
   <div class="office">
     <form id="form" novalidate>
       <label>Your name<input id="fName" autocomplete="name" required></label>
@@ -276,12 +298,12 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
       <label>What's it about?<select id="fTopic"><option>A full-time role</option><option>AI agent project</option><option>Collaboration</option><option>Just saying hi</option></select></label>
       <label>Message<textarea id="fMsg" required></textarea></label>
       <div class="err" id="err" role="alert"></div>
-      <div class="row" style="margin-top:0"><button class="btn" type="submit">Print ticket</button></div>
+      <div class="row" style="margin-top:0"><button class="btn" type="submit">Copy to LinkedIn</button></div>
     </form>
     <div>
       <div class="ticket blank" id="ticket" aria-live="polite">
         <div class="route"><div>You<small>Departing</small></div><span class="track"></span><div style="text-align:right">Anisha<small>Arriving</small></div></div>
-        <hr><p style="margin:0">Your ticket appears here once you print it.</p>
+        <hr><p style="margin:0">Your ticket appears here, ready to paste into LinkedIn.</p>
       </div>
       <div class="row" id="tActions" hidden>
         <button class="btn" id="copyMsg">Copy message</button>
@@ -316,8 +338,6 @@ footer .wrap{display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;
 /* ===== EDIT YOUR CONTENT HERE =====
    ph:true marks a placeholder station (dashed). Replace its text, set ph:false, and add code/demo links. */
 const LINKEDIN="https://www.linkedin.com/in/anisha-kingsly";
-/* Free contact form: sign up at formspree.io, create a form, paste its URL here, e.g. "https://formspree.io/f/abcdwxyz". Leave empty to only print the ticket. */
-const FORM_ENDPOINT="";
 const LINES={
   ai:{name:"AI & agents",c:"var(--ai)",skills:"Claude API, GPT-4, Gemini, MCP servers, tool calling, LangChain RAG, prompt design, LLM evaluation",path:"M120 300 H890"},
   web:{name:"Backend & web",c:"var(--web)",skills:"C#, ASP.NET Core, Django, Angular, SQL Server, PostgreSQL, JavaScript, SCSS",path:"M500 120 V470"},
@@ -349,13 +369,21 @@ const P=[
  {id:"raglab",res:"Shows which chunking and retrieval setup finds the evidence, and whether answers stick to it.",t:"RAG Quality Lab",x:400,y:470,l:["data"],lab:[400,500,"middle"],yr:"2026",d:"A test bench for retrieval-augmented generation. Pick up to four chunking and retrieval setups, run them on the same question set, and compare recall, MRR, precision, cost and faithfulness side by side.",pts:["Chunking: fixed size with overlap, sentence windows, paragraphs and recursive splitting, all tracked by character offset","Retrieval: BM25, TF-IDF, in-browser MiniLM embeddings, and hybrid search with reciprocal rank fusion","Scores retrieval against gold evidence spans (Hit@k, MRR, context recall, precision) and answers for faithfulness and F1, with an optional LLM judge","Runs in the browser with Chrome built-in AI, WebLLM or the visitor's own key; no server, no stored data, tested in CI"],st:"JavaScript, transformers.js, BM25, WebLLM, Chrome Prompt API, Cloudflare Pages",demo:"https://anishak17-rag-quality-lab.pages.dev"},
  {id:"guard",res:"Masks personal data and blocks jailbreaks before a prompt reaches any LLM.",t:"LLM Guardrails Gateway",x:500,y:180,l:["web","ai"],lab:[486,186,"end"],yr:"2026",d:"A proxy that sits in front of any LLM and adds PII masking, jailbreak checks, output scanning and rate limits. It ships as an OpenAI-compatible Node server, and the demo runs the same pipeline in the browser.",pts:["Masks emails, phones, IBANs, cards, Dutch BSNs and API keys as placeholders, then restores them in the answer","Jailbreak scoring that sees through leetspeak, zero-width characters, spaced letters and base64 payloads","Output scan redacts new PII and withholds answers that leak a canary token from the system prompt","Per-client token bucket and token budget with HTTP 429; zero dependencies, tested in CI"],st:"JavaScript, Node.js, WebLLM, Chrome Prompt API",demo:"https://anishak17-llm-guardrails-gateway.pages.dev"}
 ];
-const NUMS=[["5+","years in production"],["15+","live demos you can try"],["150+","hours saved per month"],["25%","less KYC fraud risk"]];
+const NUMS=[["5+","years in production"],["20","live demos you can try"],["150+","hours saved per month"],["25%","less KYC fraud risk"]];
 const JOBS=[
- {when:"Jun 26 – now",where:"Bloxs Software",role:"AI Innovation Engineer",status:"Boarding",c:"var(--ai)",d:["Utrecht, Netherlands · real-estate SaaS","Building AI features with .NET, Angular and the Claude API"]},
- {when:"Aug 25 – Mar 26",where:"Technodysis",role:"Senior AI Developer",status:"Completed",c:"var(--web)",d:["Bangalore, India","Multilingual banking KYC pipeline with Gemini and OCR for a bank: 25% less fraud risk","XGBoost reconciliation engine: 95%+ precision, 150+ hours saved per month","GPT-4 agentic QA runner with Selenium for medical-device software: 60% shorter manual QA cycles"]},
- {when:"Jul 21 – Aug 25",where:"TCS",role:"Data Scientist / Engineer",status:"Completed",c:"var(--data)",d:["Tata Consultancy Services, Bangalore","Time-series forecasting on telecom data with online retraining and drift detection","Dynamic anomaly detection and visualizations for network operations teams","Elevate Wings Award"]},
+ {when:"Jun 2026 – now",where:"Bloxs Software",role:"AI Innovation Engineer",status:"Boarding",c:"var(--ai)",d:["Utrecht, Netherlands · real-estate SaaS","Took the Mies AI agent from proof of concept to production in the Bloxs SaaS platform (.NET Core API, Angular, Claude API), live for 120+ client organizations and resolving about 70% of tier-1 support tickets on its own","Built tenant-scoped MCP data tools, an async streaming engine (under 800 ms to first token, 35% fewer tokens), Cosmos DB telemetry for quality and cost, Freshdesk escalation and a localized Angular chat UI"]},
+ {when:"Aug 2025 – Mar 2026",where:"Technodysis",role:"Senior AI Developer / AI Developer",status:"Completed",c:"var(--web)",d:["Bangalore, India","Multilingual banking KYC pipeline with Gemini and OCR for a bank: 25% less fraud risk","XGBoost reconciliation engine: 95%+ precision, 150+ hours saved per month","GPT-4 agentic QA runner with Selenium for medical-device software: 60% shorter manual QA cycles"]},
+ {when:"Jul 2021 – Aug 2025",where:"TCS",role:"Data Scientist / Engineer",status:"Completed",c:"var(--data)",d:["Tata Consultancy Services, Bangalore","Time-series forecasting on telecom data with online retraining and drift detection","Dynamic anomaly detection and visualizations for network operations teams","Elevate Wings Award"]},
  {when:"2022 – 2025",where:"BITS Pilani",role:"M.Tech AI and ML",status:"Completed",c:"#f5f5f2",d:["M.Tech in Artificial Intelligence & Machine Learning",["Thesis published on IEEE Xplore","https://ieeexplore.ieee.org/document/9451688/"]]},
  {when:"2017 – 2021",where:"Karunya Univ",role:"B.Tech ECE",status:"Completed",c:"#f5f5f2",d:["B.Tech in Electronics & Communication Engineering, Karunya University"]}
+];
+const SKILLS=[
+ {t:"Languages",c:"var(--ink)",s:["Python","C#","JavaScript","SQL","HTML/SCSS"]},
+ {t:"AI & agents",c:"var(--ai)",s:["Claude API","OpenAI GPT-4","Google Gemini","MCP servers","Tool / function calling","LangChain RAG","Prompt design","LLM telemetry & evaluation"]},
+ {t:"Backend & APIs",c:"var(--web)",s:["ASP.NET Core / .NET Core","Django","Python services","Async response streaming","SQL Server","PostgreSQL"]},
+ {t:"Frontend",c:"var(--web)",s:["Angular","SCSS","Responsive, localized chat UI"]},
+ {t:"Data & ML",c:"var(--data)",s:["XGBoost","Time-series forecasting","Drift detection","Anomaly detection","OCR"]},
+ {t:"Azure & DevOps",c:"var(--cloud)",s:["Azure","Azure Cosmos DB","Azure DevOps","GitHub Actions (CI/CD)","Docker","Git","Claude Code"]}
 ];
 const PASSES=[
  {t:"Azure AI Fundamentals",d:"Microsoft Certified, AI-900",c:"var(--web)"},
@@ -366,16 +394,16 @@ const PASSES=[
 /* Agent knowledge: keywords → tool + answer. Edit freely. */
 const KB=[
  {k:["rag","retrieval","chunk","chunking","embedding","recall","faithfulness","evaluation","eval"],tool:"get_project('raglab')",a:"RAG Quality Lab is Anisha's test bench for retrieval. It compares chunking and retrieval setups side by side and scores recall, MRR, precision and answer faithfulness, all in your browser."},
- {k:["agent","support","current","now","job"],tool:"get_project('support')",a:"Anisha is an AI Innovation Engineer in Utrecht. Her AI support agent project answers FAQs, looks up orders and hands hard cases to a person, with every change waiting for human approval. Try it live in the Support Agent Demo."},
+ {k:["agent","support","current","now","job"],tool:"get_project('support')",a:"Anisha is an AI Innovation Engineer at Bloxs Software. Her AI support agent project answers FAQs, looks up orders and hands hard cases to a person, with every change waiting for human approval. Try it live in the Support Agent Demo."},
  {k:["multi-agent","multi","single","router","hitl","approval","redaction","pii","demo"],tool:"get_project('support')",a:"Her Support Agent Demo compares one agent with a router that delegates to specialist agents. It has a C# API with an MCP server, an Angular UI, PII redaction and human approval for refunds and cancellations, and it runs free in your browser."},
  {k:["mcp","tenant","tool","secure","security"],tool:"get_project('mtg')",a:"She built tenant-scoped MCP tools so an agent reads only the current customer's data, and MCP Tenant Guard to test MCP servers for cross-tenant leaks. Security and reliability are a big focus in her work."},
  {k:["skill","stack","tech","language","python","c#",".net","dotnet","django","azure","sql"],tool:"get_skills()",a:"Languages: Python, C#, JavaScript, SQL, HTML/SCSS. Backend: ASP.NET Core, Django, SQL Server, PostgreSQL. AI: Claude API, GPT-4, Gemini, MCP, tool calling, LangChain RAG, LLM evaluation. Cloud: Azure, Cosmos DB, Azure DevOps, GitHub Actions, Docker."},
  {k:["kyc","ocr","gemini","redact","privacy"],tool:"get_project('redact')",a:"Privacy Redactor finds and redacts BSNs, IBANs, emails and faces in ID scans, entirely in the browser. Dutch Letter Explainer reuses the same OCR to explain official letters."},
  {k:["ml","machine","data","forecast","telecom","xgboost","model"],tool:"get_experience('data')",a:"She spent four years as a Data Scientist / Engineer, building forecasting models on telecom data with online retraining and drift detection, plus anomaly detection for network operations."},
  {k:["study","education","degree","bits","mtech","university","college"],tool:"get_education()",a:"M.Tech in AI & Machine Learning from BITS Pilani (2022–2025) and a B.Tech in Electronics & Communication from Karunya University (2017–2021). She holds Azure AI-900 and AZ-900 certifications."},
- {k:["visa","authorized","authorised","work permit","location","where","netherlands","relocat","remote"],tool:"get_profile()",a:"Anisha is based in Hilversum, Netherlands, and is EU work authorized."},
+ {k:["visa","authorized","authorised","work permit","location","where","netherlands","relocat","remote"],tool:"get_profile()",a:"Anisha is based in Almere, Netherlands, and is EU work authorized."},
  {k:["dutch","speak","english","tamil"],tool:"get_profile()",a:"English (fluent), Tamil (native) and Dutch (A2, still learning)."},
- {k:["contact","email","hire","reach","linkedin","available","cv","resume"],tool:"get_contact()",a:"Reach her on LinkedIn at linkedin.com/in/anisha-kingsly. You can also print a ticket in the Ticket office below, or download her CV at the top."},
+ {k:["contact","email","hire","reach","linkedin","available","cv","resume"],tool:"get_contact()",a:"Reach her on LinkedIn at linkedin.com/in/anisha-kingsly. You can also write a message in the Ticket office below and copy it to LinkedIn, or read her resume on this page."},
  {k:["observability","trace","traces","tracing","telemetry","opentelemetry","latency","replay","monitoring"],tool:"get_project('traces')",a:"Her Agent Trace Viewer replays AI agent runs on a waterfall and flags failures, retries, loops and slow steps. It imports OpenTelemetry traces and runs free in your browser."},
  {k:["eval","evals","evaluation","benchmark","regression","test set","compare models","llm eval"],tool:"get_project('evals')",a:"The LLM Eval Dashboard compares prompts and models on a test set. It scores each case automatically, shows regressions against a baseline, and reports latency and cost per run. It runs free in your browser."},
  {k:["guardrail","guardrails","gateway","proxy","rate limit","masking"],tool:"get_project('guard')",a:"The LLM Guardrails Gateway is a proxy Anisha built to sit in front of any LLM. It masks personal data, blocks jailbreak attempts, scans answers for leaks and rate-limits clients. The demo runs in your browser."},
@@ -494,6 +522,9 @@ const bo=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){flip();b
 bo.observe($("#board"));
 $("#board").addEventListener("click",e=>{const b=e.target.closest(".brow");if(!b)return;const d=$("#"+b.getAttribute("aria-controls"));const o=!d.classList.contains("open");d.classList.toggle("open",o);b.setAttribute("aria-expanded",o)});
 
+/* skills */
+$("#skillList").innerHTML=SKILLS.map(g=>`<div class="skill" style="--c:${g.c}"><h3>${esc(g.t)}</h3><ul>${g.s.map(x=>`<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+
 /* passes */
 $("#passList").innerHTML=PASSES.map(p=>`<div class="pass${p.ph?" ph":""}" style="--c:${p.c}"><h3>${esc(p.t)}</h3>${p.d?`<p>${esc(p.d)}</p>`:""}${p.langs?`<div class="meter">${p.langs.map(([n,l,v])=>`<div><span>${esc(n)}</span><s><u data-w="${v}"></u></s><small>${esc(l)}</small></div>`).join("")}</div>`:""}</div>`).join("");
 const po=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){document.querySelectorAll(".meter u").forEach(u=>u.style.width=u.dataset.w+"%");po.disconnect()}},{threshold:.3});
@@ -510,7 +541,7 @@ $("#form").addEventListener("submit",e=>{
   e.preventDefault();
   const n=$("#fName").value.trim(),m=$("#fMail").value.trim(),t=$("#fTopic").value,msg=$("#fMsg").value.trim();
   const miss=[!n&&"your name",!/^\S+@\S+\.\S+$/.test(m)&&"a valid email",!msg&&"a message"].filter(Boolean);
-  if(miss.length){$("#err").textContent="Add "+miss.join(", ")+" to print your ticket.";return}
+  if(miss.length){$("#err").textContent="Add "+miss.join(", ")+" to make your ticket.";return}
   $("#err").textContent="";
   const ref="AK-"+Math.random().toString(36).slice(2,7).toUpperCase();
   const tk=$("#ticket");tk.classList.remove("blank","printing");void tk.offsetWidth;tk.classList.add("printing");
@@ -518,7 +549,7 @@ $("#form").addEventListener("submit",e=>{
   <p style="margin:0 0 6px"><strong>${esc(t)}</strong> · Ticket ${ref}</p><p class="tmsg" style="margin:0">${esc(msg)}</p><p class="note" style="margin:14px 0 0">Reply to ${esc(m)}</p>`;
   ticketText=`Subject: ${t} (${ref})\n\n${msg}\n\n${n}\n${m}`;
   $("#tActions").hidden=false;
-  if(FORM_ENDPOINT){fetch(FORM_ENDPOINT,{method:"POST",headers:{Accept:"application/json","Content-Type":"application/json"},body:JSON.stringify({name:n,email:m,topic:t,message:msg,ref})}).then(r=>say(r.ok?"Ticket sent. I'll reply soon.":"Couldn't send. Copy it to LinkedIn instead.")).catch(()=>say("Couldn't send. Copy it to LinkedIn instead."))}else say("Ticket printed");
+  copy(ticketText,"Message copied. Paste it into a LinkedIn message");
 });
 $("#copyMsg").onclick=()=>copy(ticketText,"Message copied. Paste it into a LinkedIn message");
 
@@ -528,9 +559,8 @@ const sect=(t,h,k)=>({t,k,sub:"Section",run:()=>document.getElementById(h).scrol
 const CMDS=[
   ...P.map(p=>({t:p.t,k:p.l.map(l=>LINES[l].name).join(" ")+" "+p.st+" "+p.d,sub:p.ph?"Under construction":p.l.length>1?"Interchange":"Station",c:LINES[p.l[0]].c,run:()=>openStation(p.id)})),
   ...Object.entries(LINES).map(([k,v])=>({t:`Ride the ${v.name} line`,k:v.skills+" "+({ai:"red",web:"blue",data:"yellow",cloud:"green"})[k],sub:"Line",c:v.c,run:()=>{$("#top").scrollIntoView();if(active!==k)highlight(k)}})),
-  sect("Work","work","projects stations"),sect("Ask my agent","agent","chat bot ai demo"),sect("Experience","journey","jobs departures resume"),sect("Passes and awards","passes","certification azure languages dutch"),sect("Contact","contact","ticket hire message"),
+  sect("Work","work","projects stations"),sect("Ask my agent","agent","chat bot ai demo"),sect("Resume","resume","cv skills profile"),sect("Experience","journey","jobs departures resume"),sect("Passes and awards","passes","certification azure languages dutch"),sect("Contact","contact","ticket hire message linkedin"),
   {t:"Open LinkedIn",k:"mail contact email",sub:"Action",run:()=>{location.href=LINKEDIN}},
-  {t:"Download CV",k:"resume pdf",sub:"Action",run:()=>{location.href="resume.pdf"}},
   {t:"Pause or run trains",k:"animation motion",sub:"Action",run:()=>setTrains(!running)},
   {t:"Surprise me",k:"random",sub:"Action",run:()=>openStation(P[Math.floor(Math.random()*P.length)].id)}
 ];
